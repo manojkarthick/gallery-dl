@@ -1,7 +1,7 @@
 FROM python:3.15-slim@sha256:614f36057c9e5cc2d5e0f537d9e6986170e27bc010d05aefe969ab3e11da9f5f
 
 # renovate: datasource=pypi depName=gallery-dl versioning=pep440
-ARG GALLERY_DL_VERSION=1.32.22
+ARG GALLERY_DL_VERSION=1.32.23
 
 RUN pip install uv && \
     uv tool install gallery-dl==${GALLERY_DL_VERSION}
